@@ -1,0 +1,54 @@
+# Node
+node_modules/
+.pnpm/
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+npm-debug.log*
+pnpm-debug.log*
+
+# Vite / Build
+dist/
+build/
+out/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# React Router dev / file routes
+.react-router/
+
+# Logs
+*.log
+logs/
+*.tsbuildinfo
+
+# Misc
+.cache/
+.vite/
+*.tmp
+*.swp
+*.bak
+*.old
+
+# Coverage
+coverage/
+*.lcov
+
+# Optional / temporary
+*.local
+*.tmp
